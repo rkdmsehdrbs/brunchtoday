@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>브런치 오늘 · 부경대 후문 분홍 카페</title>
+<meta name="claude:search" content="부경대 후문 앞 분홍 창틀 카페 '브런치 오늘'의 랜딩페이지 시안입니다. 따뜻한 갈색 히어로, 대표 메뉴 카드, 두 칸 메뉴판, 과일 모찌 택배 주문, 오시는 길과 문의가 있습니다. 브런치·디저트 카페 스타일의 발표용 목업입니다.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Noto+Serif+KR:wght@400;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/laptop.css">
+</head>
+<body>
+
+<nav><div class="wrap"><b>Brunch 오늘</b>
+<div class="links"><a href="#menu">메뉴</a><a href="#mochi">모찌 주문</a><a href="#visit" class="hide-s">오시는 길</a><a href="#ask" class="hide-s">문의</a><a class="navbtn" href="#mochi">주문하기</a></div></div></nav>
+
+<header class="hero"><div class="wrap">
+  <div>
+    <p style="letter-spacing:.28em;font-size:.75rem;margin:0 0 14px;color:#f2a1b8">PASTA · DESSERT · COFFEE</p>
+    <h1>오늘도,<br>달콤한 한 입.</h1>
+    <p>부경대 후문 분홍 창틀 가게에서 갓 내린 커피와 쫀득한 과일 모찌를 만나보세요. 모찌는 택배로도 보내드려요.</p>
+    <div class="cta"><a class="btn" href="#menu">메뉴 보기</a><a class="btn ghost" href="#mochi">모찌 택배 주문</a></div>
+  </div>
+  <img class="art" src="images/dino.jpg" data-ph="dino" alt="아이스 커피와 크럼블 케이크">
+</div></header>
+<div class="strip"><div class="wrap"><span><b>위치</b> 부경대 후문 앞 수영로 334번길 56-1</span><span><b>영업시간</b> 10:00 – 19:00</span><span><b>아메리카노</b> 1,500원</span></div></div>
+
+<main>
+<section id="highlights"><div class="wrap">
+  <div class="head"><h2>오늘의 하이라이트</h2><p>이 집에서 꼭 먹어봐야 할 세 가지</p></div>
+  <div class="cards3">
+    <div class="hl"><img class="art" src="images/latte.jpg" data-ph="latte" alt="라떼"><h3>시그니처 커피</h3><p>1,500원부터 시작하는 하루 커피</p><a href="#menu">메뉴 보기</a></div>
+    <div class="hl"><img class="art" src="images/mochiP.jpg" data-ph="mochiP" alt="과일 모찌"><h3>쫀득 과일 모찌</h3><p>이 집 베스트셀러 디저트</p><a href="#mochi">택배 주문</a></div>
+    <div class="hl"><img class="art" src="images/tray1.jpg" data-ph="tray1" alt="음료와 케이크가 놓인 트레이"><h3>브런치 식사</h3><p>파스타, 오믈렛, 쫄면우동</p><a href="#menu">메뉴 보기</a></div>
+  </div>
+</div></section>
+
+<section id="mochi" style="background:var(--soft)"><div class="wrap">
+  <div class="head"><h2>과일 모찌 택배</h2><p id="left">오늘 주문 20건 한정 · 신선하게 만들어 보내드려요</p></div>
+  <div class="pgrid" id="pgrid"></div>
+  <div class="box" style="margin-top:24px">
+    <h3 style="font-size:1.2rem">배송 정보</h3>
+    <label for="name" style="margin-top:10px">받는 분 이름</label><input id="name" autocomplete="name">
+    <label for="tel">연락처</label><input id="tel" type="tel" autocomplete="tel" placeholder="010-0000-0000">
+    <label for="addr">배송 주소</label><input id="addr" autocomplete="street-address">
+    <label for="memo">요청사항</label><textarea id="memo" rows="2" placeholder="선물 포장, 배송 요청 등"></textarea>
+    <div class="total"><span>합계 <span class="note" id="cnt"></span></span><span id="sum">0원</span></div>
+    <p class="note" style="margin:0 0 16px">택배비 3,500원 별도 · 하루 20건 한정</p>
+    <button class="btn" id="go" type="button">주문서 만들기</button>
+    <p class="note" id="err" role="alert" style="color:var(--pink-d)"></p>
+    <div class="result" id="result">
+      <p><b>주문서가 만들어졌어요.</b> 복사해서 가게 문자나 카카오톡으로 보내 주세요.</p>
+      <textarea id="out" readonly aria-label="주문서"></textarea>
+    </div>
+  </div>
+</div></section>
+
+<section id="menu"><div class="wrap">
+  <div class="head"><h2>메뉴</h2><p>가격은 모두 매장 기준이에요</p></div>
+  <div id="menus"></div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="head"><p class="eyebrow">MOOD</p><h2>오늘의 한 잔, 오늘의 한 조각</h2><p>분위기 참고 사진 · 발표용 시안</p></div>
+  <div class="gal"><img src="images/tray1.jpg" data-ph="tray1" alt="음료 두 잔과 케이크 한 조각"><img src="images/cup.jpg" data-ph="cup" alt="커피 한 잔과 초콜릿 케이크"><img src="images/dino.jpg" data-ph="dino" alt="아이스 커피와 케이크"><img src="images/cake.jpg" data-ph="cake" alt="커피와 케이크"></div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="story">
+    <img class="art" src="images/tea.jpg" data-ph="tea" alt="나무 트레이에 담긴 커피와 디저트">
+    <div class="t">
+      <h2>커피만 파는 곳이 아니에요</h2>
+      <p>수업 사이 1,500원 커피 한 잔도, 친구와 나누는 파스타 한 접시도 편하게. 분홍 창틀 안쪽은 생각보다 아늑해요.</p>
+      <p><strong>35개 중 24개</strong><br><span style="font-size:.9rem">네이버 지도 리뷰 중 모찌 후기 수</span></p>
+    </div>
+  </div>
+</div></section>
+
+<section id="visit" style="background:var(--soft)"><div class="wrap">
+  <div class="head"><h2>오시는 길</h2></div>
+  <div class="box" style="display:flex;gap:22px;align-items:center;flex-wrap:wrap"><img src="images/store.jpg" data-ph="store" alt="브런치 오늘 매장 외관" style="width:160px;aspect-ratio:1;object-fit:cover;border-radius:14px;flex:none"><dl class="info" style="flex:1;min-width:220px">
+    <div><dt>주소</dt><dd>부산 남구 수영로 334번길 56-1 101호<br><span class="note">부경대 후문 앞, 분홍 창틀이 있는 코너 가게</span></dd></div>
+    <div><dt>영업시간</dt><dd>매일 10:00 – 19:00</dd></div>
+    <div><dt>전화</dt><dd><a href="tel:01012344321" style="color:inherit">010-1234-4321</a></dd></div>
+  </dl></div>
+</div></section>
+
+<section id="ask"><div class="wrap">
+  <div class="head"><h2>문의하기</h2><p>단체 주문, 배송, 메뉴가 궁금하면 남겨 주세요</p></div>
+  <div class="box">
+    <label for="cn" style="margin-top:0">이름</label><input id="cn">
+    <label for="cc">연락처</label><input id="cc" type="tel">
+    <label for="cm">문의 내용</label><textarea id="cm" rows="4"></textarea>
+    <p style="margin:16px 0 0"><button class="btn" id="cs" type="button">문의 내용 만들기</button></p>
+    <div class="result" id="cr"><textarea id="co" readonly aria-label="문의 내용"></textarea></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap footer-g">
+  <div><b>Brunch 오늘</b><p style="margin:6px 0 0">Pasta · Dessert · Coffee</p></div>
+  <div><a href="#menu">메뉴</a><a href="#mochi">모찌 주문</a><a href="#visit">오시는 길</a><a href="#ask">문의</a></div>
+  <div>부산 남구 수영로 334번길 56-1 101호<br>영업시간 10:00 – 19:00<br><span style="opacity:.7">© 이웃집 마케터 · 수업 발표용 시안</span></div>
+</div></footer>
+
+<script src="js/laptop.js"></script>
+</body>
+</html>
