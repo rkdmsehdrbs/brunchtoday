@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>브런치 오늘 · 모바일 앱 시안</title>
+<meta name="claude:search" content="부경대 후문 분홍 카페 '브런치 오늘'의 모바일 앱 화면 시안입니다. 휴대폰 프레임 안에서 홈, 메뉴, 모찌 택배 주문, 위치와 문의를 보여주며 탭형과 스크롤형 두 가지 구성을 전환해 비교합니다. 발표용 목업입니다.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Noto+Serif+KR:wght@400;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/mobile.css">
+</head>
+<body data-mode="A">
+
+<div class="top"><div class="seg" role="group" aria-label="시안 선택"><button type="button" data-m="A" aria-pressed="true">시안 A · 탭형</button><button type="button" data-m="B" aria-pressed="false">시안 B · 스크롤형</button></div></div>
+<div class="stage">
+ <div class="side">
+  <p class="note" style="letter-spacing:.24em">PASTA · DESSERT · COFFEE</p>
+  <h1 class="serif">휴대폰으로<br>열어보는 <i>오늘</i></h1>
+  <p>부경대 후문 분홍 카페 "브런치 오늘"의 모바일 화면 시안이에요. 위에서 A, B 두 가지 구성을 바꿔가며 비교해 보세요.</p>
+  <p id="desc"></p>
+  <div class="qr"><svg viewBox="0 0 8 8" aria-hidden="true"><rect width="8" height="8" rx="1" fill="var(--soft)"/><g fill="var(--ink)"><rect x="1" y="1" width="2" height="2"/><rect x="5" y="1" width="2" height="2"/><rect x="1" y="5" width="2" height="2"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="5" width="2" height="1"/><rect x="4" y="6" width="1" height="1"/><rect x="6" y="6" width="1" height="1"/></g></svg><span class="note">카메라로 QR을 찍으면 앱 화면으로 바로 열려요 <br>(발표용 자리 표시)</span></div>
+ </div>
+ <div class="phone"><div class="screen">
+  <div class="status"><span>9:41</span><span>5G ▂▄▆ ▮</span></div>
+  <div class="appbar"><b class="serif">Brunch 오늘</b><span>부경대 후문 · 분홍 창틀</span></div>
+  <div class="chips" id="chips"></div>
+  <div class="scroll" id="scroll">
+
+  <section class="sec on" id="s-home" data-t="home"><div class="pad">
+   <div class="hero"><img src="images/dino.jpg" data-ph="dino" alt="아이스 커피와 크럼블 케이크"><div><small>PASTA · DESSERT · COFFEE</small><h2>오늘도,<br>달콤한 한 입.</h2><button class="btn sm" type="button" data-go="order" style="align-self:flex-start">모찌 주문하기</button></div></div>
+   <div class="facts"><span>아메리카노 1,500원</span><span>분홍 창틀 코너 가게</span><span>모찌 택배 하루 20건</span></div>
+   <h2 class="h">베스트 셀러</h2>
+   <div class="card"><img class="th2" src="images/mochiP.jpg" data-ph="mochiP" alt="과일 모찌"><div style="flex:1"><h3>과일 모찌 (쫀득)</h3><p>이 집 대표 디저트</p><div class="rowx"><b>12,000원~</b><button class="btn sm" type="button" id="add1">담기</button></div></div></div>
+   <h2 class="h">오늘의 한 잔, 한 조각</h2>
+   <div class="gal"><img src="images/mochiO.jpg" data-ph="mochiO" alt="귤 모찌"><img src="images/mochiP.jpg" data-ph="mochiP" alt="과일 모찌"><img src="images/latte.jpg" data-ph="latte" alt="라떼"><img src="images/strawb.jpg" data-ph="strawb" alt="딸기라떼"><img src="images/tray1.jpg" data-ph="tray1" alt="음료와 케이크"><img src="images/cup.jpg" data-ph="cup" alt="커피와 케이크"><img src="images/cake.jpg" data-ph="cake" alt="커피와 케이크"><img src="images/tea.jpg" data-ph="tea" alt="나무 트레이"></div>
+   <p class="note">분위기 참고 사진 · 발표용 시안</p>
+   <div class="stat"><strong>35개 중 24개</strong>네이버 지도 리뷰 중 모찌 후기 수</div>
+  </div></section>
+
+  <section class="sec" id="s-menu" data-t="menu"><div class="pad">
+   <h2 class="h" style="margin-top:0">메뉴</h2><div id="menus"></div>
+  </div></section>
+
+  <section class="sec" id="s-order" data-t="order"><div class="pad">
+   <h2 class="h" style="margin-top:0">과일 모찌 택배</h2><p class="note" style="margin:0 0 12px">오늘 주문 20건 한정 · 택배비 3,500원 별도</p>
+   <div id="prods"></div>
+   <label for="name">받는 분 이름</label><input id="name" autocomplete="name">
+   <label for="tel">연락처</label><input id="tel" type="tel" autocomplete="tel" placeholder="010-0000-0000">
+   <label for="addr">배송 주소</label><input id="addr" autocomplete="street-address">
+   <label for="memo">요청사항</label><textarea id="memo" rows="2"></textarea>
+   <div class="total"><span>합계 <span class="note" id="cnt"></span></span><span id="sum">0원</span></div>
+   <button class="btn" id="go" type="button">주문서 만들기</button>
+   <p class="note" id="err" role="alert" style="color:var(--pink-d)"></p>
+   <div class="result" id="result"><p class="note">복사해서 가게 문자나 카카오톡으로 보내 주세요.</p><textarea id="out" readonly aria-label="주문서"></textarea></div>
+  </div></section>
+
+  <section class="sec" id="s-info" data-t="info"><div class="pad">
+   <h2 class="h" style="margin-top:0">오시는 길</h2>
+   <div class="card" style="line-height:1.8"><img src="images/store.jpg" data-ph="store" alt="브런치 오늘 매장 외관" style="width:96px;height:96px;object-fit:cover;border-radius:12px;flex:none"><div><b>부산 남구 수영로 334번길 56-1 101호</b><br><span class="note">부경대 후문 앞, 분홍 창틀 코너 가게</span><br>영업시간 10:00 – 19:00<br>전화 <a href="tel:01012344321" style="color:inherit">010-1234-4321</a></div></div>
+   <h2 class="h">문의하기</h2>
+   <label for="cn" style="margin-top:0">이름</label><input id="cn">
+   <label for="cc">연락처</label><input id="cc" type="tel">
+   <label for="cm">문의 내용</label><textarea id="cm" rows="3"></textarea>
+   <p style="margin:14px 0 0"><button class="btn" id="cs" type="button">문의 내용 만들기</button></p>
+   <div class="result" id="cr"><textarea id="co" readonly aria-label="문의 내용"></textarea></div>
+   <p class="note" style="text-align:center;margin-top:22px">© 이웃집 마케터 · 수업 발표용 시안</p>
+  </div></section>
+
+  </div>
+  <div class="cta"><button class="btn" type="button" data-go="order"><span>모찌 주문하기</span><span id="sum2">0원</span></button></div>
+  <nav class="tabbar" id="tabbar" role="tablist" aria-label="화면 이동">
+   <button role="tab" data-go="home" aria-selected="true"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h14V10"/></svg>홈</button>
+   <button role="tab" data-go="menu" aria-selected="false"><svg viewBox="0 0 24 24"><path d="M6 3v8a3 3 0 0 0 3 3v7M9 3v6M12 3v8M17 3c-2 2-2 6 0 8v10"/></svg>메뉴</button>
+   <button role="tab" data-go="order" aria-selected="false"><svg viewBox="0 0 24 24"><path d="M4 8h16l-1.5 12h-13zM9 8a3 3 0 0 1 6 0"/></svg>모찌 주문</button>
+   <button role="tab" data-go="info" aria-selected="false"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11zM12 12a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg>위치·문의</button>
+  </nav>
+  <div class="toast" id="toast" role="status"></div>
+ </div></div>
+</div>
+<script src="js/mobile.js"></script>
+</body>
+</html>
